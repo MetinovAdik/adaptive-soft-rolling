@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+benchmark_results/
+*.nsys-rep
+*.ncu-rep
+.env

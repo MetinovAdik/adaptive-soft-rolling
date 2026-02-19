@@ -1,0 +1,3245 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "model_info": {
+    "n_layers": 28,
+    "n_heads": 4,
+    "n_attention_heads": 28,
+    "d_k": 128,
+    "kv_bytes_per_token": 57344,
+    "model_memory_mb": 14526.63671875
+  },
+  "calibration": {
+    "Light": {
+      "tau": 50,
+      "comp": 0.11149298683308555,
+      "ppl": 5.626027453582274,
+      "delta": 4.26700760371308
+    },
+    "Moderate": {
+      "tau": 100,
+      "comp": 0.4228164476938795,
+      "ppl": 6.631886249944731,
+      "delta": 22.908560215015548
+    },
+    "Aggressive": {
+      "tau": 1000,
+      "comp": 0.5007077919096053,
+      "ppl": 6.979595712987165,
+      "delta": 29.35264985482775
+    },
+    "baseline_ppl": 5.395788737857596
+  },
+  "baseline_tok_s": 31.570536933458513,
+  "baseline_result": {
+    "n_generated": 500,
+    "time_s": 15.837551355361938,
+    "tok_per_sec": 31.570536933458513,
+    "compression": 0.0,
+    "method": "baseline"
+  },
+  "asrkf_moderate_tok_s": 31.72753082434511,
+  "asrkf_runs": {
+    "Light": {
+      "n_generated": 500,
+      "time_s": 15.729905366897583,
+      "tok_per_sec": 31.786586653738734,
+      "compression": 0.15441179275512695,
+      "total_tokens": 544,
+      "active": 460,
+      "frozen": 84,
+      "timeline": [
+        {
+          "step": 0,
+          "seq_len": 45,
+          "active": 44,
+          "frozen": 1,
+          "compression": 0.02222222089767456
+        },
+        {
+          "step": 10,
+          "seq_len": 55,
+          "active": 51,
+          "frozen": 4,
+          "compression": 0.0727272629737854
+        },
+        {
+          "step": 20,
+          "seq_len": 65,
+          "active": 61,
+          "frozen": 4,
+          "compression": 0.0615384578704834
+        },
+        {
+          "step": 30,
+          "seq_len": 75,
+          "active": 67,
+          "frozen": 8,
+          "compression": 0.1066666841506958
+        },
+        {
+          "step": 40,
+          "seq_len": 85,
+          "active": 72,
+          "frozen": 13,
+          "compression": 0.15294116735458374
+        },
+        {
+          "step": 50,
+          "seq_len": 95,
+          "active": 83,
+          "frozen": 12,
+          "compression": 0.12631577253341675
+        },
+        {
+          "step": 60,
+          "seq_len": 105,
+          "active": 91,
+          "frozen": 14,
+          "compression": 0.13333332538604736
+        },
+        {
+          "step": 70,
+          "seq_len": 115,
+          "active": 96,
+          "frozen": 19,
+          "compression": 0.16521739959716797
+        },
+        {
+          "step": 80,
+          "seq_len": 125,
+          "active": 113,
+          "frozen": 12,
+          "compression": 0.09600001573562622
+        },
+        {
+          "step": 90,
+          "seq_len": 135,
+          "active": 123,
+          "frozen": 12,
+          "compression": 0.08888888359069824
+        },
+        {
+          "step": 100,
+          "seq_len": 145,
+          "active": 128,
+          "frozen": 17,
+          "compression": 0.11724138259887695
+        },
+        {
+          "step": 110,
+          "seq_len": 155,
+          "active": 135,
+          "frozen": 20,
+          "compression": 0.12903225421905518
+        },
+        {
+          "step": 120,
+          "seq_len": 165,
+          "active": 149,
+          "frozen": 16,
+          "compression": 0.09696972370147705
+        },
+        {
+          "step": 130,
+          "seq_len": 175,
+          "active": 156,
+          "frozen": 19,
+          "compression": 0.10857141017913818
+        },
+        {
+          "step": 140,
+          "seq_len": 185,
+          "active": 166,
+          "frozen": 19,
+          "compression": 0.10270267724990845
+        },
+        {
+          "step": 150,
+          "seq_len": 195,
+          "active": 173,
+          "frozen": 22,
+          "compression": 0.11282050609588623
+        },
+        {
+          "step": 160,
+          "seq_len": 205,
+          "active": 173,
+          "frozen": 32,
+          "compression": 0.15609753131866455
+        },
+        {
+          "step": 170,
+          "seq_len": 215,
+          "active": 192,
+          "frozen": 23,
+          "compression": 0.10697674751281738
+        },
+        {
+          "step": 180,
+          "seq_len": 225,
+          "active": 195,
+          "frozen": 30,
+          "compression": 0.13333332538604736
+        },
+        {
+          "step": 190,
+          "seq_len": 235,
+          "active": 192,
+          "frozen": 43,
+          "compression": 0.18297874927520752
+        },
+        {
+          "step": 200,
+          "seq_len": 245,
+          "active": 213,
+          "frozen": 32,
+          "compression": 0.13061225414276123
+        },
+        {
+          "step": 210,
+          "seq_len": 255,
+          "active": 222,
+          "frozen": 33,
+          "compression": 0.1294117569923401
+        },
+        {
+          "step": 220,
+          "seq_len": 265,
+          "active": 219,
+          "frozen": 46,
+          "compression": 0.17358487844467163
+        },
+        {
+          "step": 230,
+          "seq_len": 275,
+          "active": 242,
+          "frozen": 33,
+          "compression": 0.12000000476837158
+        },
+        {
+          "step": 240,
+          "seq_len": 285,
+          "active": 238,
+          "frozen": 47,
+          "compression": 0.16491228342056274
+        },
+        {
+          "step": 250,
+          "seq_len": 295,
+          "active": 250,
+          "frozen": 45,
+          "compression": 0.1525423526763916
+        },
+        {
+          "step": 260,
+          "seq_len": 305,
+          "active": 255,
+          "frozen": 50,
+          "compression": 0.16393440961837769
+        },
+        {
+          "step": 270,
+          "seq_len": 315,
+          "active": 266,
+          "frozen": 49,
+          "compression": 0.15555554628372192
+        },
+        {
+          "step": 280,
+          "seq_len": 325,
+          "active": 279,
+          "frozen": 46,
+          "compression": 0.14153844118118286
+        },
+        {
+          "step": 290,
+          "seq_len": 335,
+          "active": 284,
+          "frozen": 51,
+          "compression": 0.15223878622055054
+        },
+        {
+          "step": 300,
+          "seq_len": 345,
+          "active": 292,
+          "frozen": 53,
+          "compression": 0.15362316370010376
+        },
+        {
+          "step": 310,
+          "seq_len": 355,
+          "active": 293,
+          "frozen": 62,
+          "compression": 0.17464786767959595
+        },
+        {
+          "step": 320,
+          "seq_len": 365,
+          "active": 304,
+          "frozen": 61,
+          "compression": 0.16712325811386108
+        },
+        {
+          "step": 330,
+          "seq_len": 375,
+          "active": 310,
+          "frozen": 65,
+          "compression": 0.17333334684371948
+        },
+        {
+          "step": 340,
+          "seq_len": 385,
+          "active": 326,
+          "frozen": 59,
+          "compression": 0.15324676036834717
+        },
+        {
+          "step": 350,
+          "seq_len": 395,
+          "active": 331,
+          "frozen": 64,
+          "compression": 0.1620253324508667
+        },
+        {
+          "step": 360,
+          "seq_len": 405,
+          "active": 336,
+          "frozen": 69,
+          "compression": 0.17037039995193481
+        },
+        {
+          "step": 370,
+          "seq_len": 415,
+          "active": 349,
+          "frozen": 66,
+          "compression": 0.15903615951538086
+        },
+        {
+          "step": 380,
+          "seq_len": 425,
+          "active": 355,
+          "frozen": 70,
+          "compression": 0.16470587253570557
+        },
+        {
+          "step": 390,
+          "seq_len": 435,
+          "active": 369,
+          "frozen": 66,
+          "compression": 0.15172415971755981
+        },
+        {
+          "step": 400,
+          "seq_len": 445,
+          "active": 374,
+          "frozen": 71,
+          "compression": 0.15955054759979248
+        },
+        {
+          "step": 410,
+          "seq_len": 455,
+          "active": 388,
+          "frozen": 67,
+          "compression": 0.14725273847579956
+        },
+        {
+          "step": 420,
+          "seq_len": 465,
+          "active": 397,
+          "frozen": 68,
+          "compression": 0.14623653888702393
+        },
+        {
+          "step": 430,
+          "seq_len": 475,
+          "active": 410,
+          "frozen": 65,
+          "compression": 0.13684213161468506
+        },
+        {
+          "step": 440,
+          "seq_len": 485,
+          "active": 414,
+          "frozen": 71,
+          "compression": 0.14639174938201904
+        },
+        {
+          "step": 450,
+          "seq_len": 495,
+          "active": 425,
+          "frozen": 70,
+          "compression": 0.14141416549682617
+        },
+        {
+          "step": 460,
+          "seq_len": 505,
+          "active": 413,
+          "frozen": 92,
+          "compression": 0.18217819929122925
+        },
+        {
+          "step": 470,
+          "seq_len": 515,
+          "active": 429,
+          "frozen": 86,
+          "compression": 0.1669902801513672
+        },
+        {
+          "step": 480,
+          "seq_len": 525,
+          "active": 442,
+          "frozen": 83,
+          "compression": 0.15809524059295654
+        },
+        {
+          "step": 490,
+          "seq_len": 535,
+          "active": 458,
+          "frozen": 77,
+          "compression": 0.1439252495765686
+        },
+        {
+          "step": 499,
+          "seq_len": 544,
+          "active": 460,
+          "frozen": 84,
+          "compression": 0.15441179275512695
+        }
+      ],
+      "method": "asrkf",
+      "tau": 50,
+      "text_preview": " Building a web application from scratch can be a daunting task, but with the right tools and guidance, it can be a rewarding experience. In this tutorial, we will walk through the process of building"
+    },
+    "Moderate": {
+      "n_generated": 500,
+      "time_s": 15.759184122085571,
+      "tok_per_sec": 31.72753082434511,
+      "compression": 0.4466911554336548,
+      "total_tokens": 544,
+      "active": 301,
+      "frozen": 243,
+      "timeline": [
+        {
+          "step": 0,
+          "seq_len": 45,
+          "active": 39,
+          "frozen": 6,
+          "compression": 0.13333332538604736
+        },
+        {
+          "step": 10,
+          "seq_len": 55,
+          "active": 50,
+          "frozen": 5,
+          "compression": 0.09090906381607056
+        },
+        {
+          "step": 20,
+          "seq_len": 65,
+          "active": 54,
+          "frozen": 11,
+          "compression": 0.16923075914382935
+        },
+        {
+          "step": 30,
+          "seq_len": 75,
+          "active": 59,
+          "frozen": 16,
+          "compression": 0.21333330869674683
+        },
+        {
+          "step": 40,
+          "seq_len": 85,
+          "active": 55,
+          "frozen": 30,
+          "compression": 0.3529411554336548
+        },
+        {
+          "step": 50,
+          "seq_len": 95,
+          "active": 60,
+          "frozen": 35,
+          "compression": 0.3684210777282715
+        },
+        {
+          "step": 60,
+          "seq_len": 105,
+          "active": 65,
+          "frozen": 40,
+          "compression": 0.3809523582458496
+        },
+        {
+          "step": 70,
+          "seq_len": 115,
+          "active": 69,
+          "frozen": 46,
+          "compression": 0.3999999761581421
+        },
+        {
+          "step": 80,
+          "seq_len": 125,
+          "active": 71,
+          "frozen": 54,
+          "compression": 0.43199998140335083
+        },
+        {
+          "step": 90,
+          "seq_len": 135,
+          "active": 72,
+          "frozen": 63,
+          "compression": 0.46666663885116577
+        },
+        {
+          "step": 100,
+          "seq_len": 145,
+          "active": 83,
+          "frozen": 62,
+          "compression": 0.4275861978530884
+        },
+        {
+          "step": 110,
+          "seq_len": 155,
+          "active": 91,
+          "frozen": 64,
+          "compression": 0.4129032492637634
+        },
+        {
+          "step": 120,
+          "seq_len": 165,
+          "active": 93,
+          "frozen": 72,
+          "compression": 0.4363636374473572
+        },
+        {
+          "step": 130,
+          "seq_len": 175,
+          "active": 102,
+          "frozen": 73,
+          "compression": 0.4171428680419922
+        },
+        {
+          "step": 140,
+          "seq_len": 185,
+          "active": 105,
+          "frozen": 80,
+          "compression": 0.4324324131011963
+        },
+        {
+          "step": 150,
+          "seq_len": 195,
+          "active": 111,
+          "frozen": 84,
+          "compression": 0.4307692050933838
+        },
+        {
+          "step": 160,
+          "seq_len": 205,
+          "active": 114,
+          "frozen": 91,
+          "compression": 0.4439024329185486
+        },
+        {
+          "step": 170,
+          "seq_len": 215,
+          "active": 119,
+          "frozen": 96,
+          "compression": 0.4465116262435913
+        },
+        {
+          "step": 180,
+          "seq_len": 225,
+          "active": 116,
+          "frozen": 109,
+          "compression": 0.48444443941116333
+        },
+        {
+          "step": 190,
+          "seq_len": 235,
+          "active": 122,
+          "frozen": 113,
+          "compression": 0.48085105419158936
+        },
+        {
+          "step": 200,
+          "seq_len": 245,
+          "active": 129,
+          "frozen": 116,
+          "compression": 0.4734693765640259
+        },
+        {
+          "step": 210,
+          "seq_len": 255,
+          "active": 134,
+          "frozen": 121,
+          "compression": 0.4745097756385803
+        },
+        {
+          "step": 220,
+          "seq_len": 265,
+          "active": 141,
+          "frozen": 124,
+          "compression": 0.4679245352745056
+        },
+        {
+          "step": 230,
+          "seq_len": 275,
+          "active": 138,
+          "frozen": 137,
+          "compression": 0.4981818199157715
+        },
+        {
+          "step": 240,
+          "seq_len": 285,
+          "active": 150,
+          "frozen": 135,
+          "compression": 0.4736841917037964
+        },
+        {
+          "step": 250,
+          "seq_len": 295,
+          "active": 156,
+          "frozen": 139,
+          "compression": 0.47118645906448364
+        },
+        {
+          "step": 260,
+          "seq_len": 305,
+          "active": 165,
+          "frozen": 140,
+          "compression": 0.4590163826942444
+        },
+        {
+          "step": 270,
+          "seq_len": 315,
+          "active": 166,
+          "frozen": 149,
+          "compression": 0.47301584482192993
+        },
+        {
+          "step": 280,
+          "seq_len": 325,
+          "active": 170,
+          "frozen": 155,
+          "compression": 0.47692304849624634
+        },
+        {
+          "step": 290,
+          "seq_len": 335,
+          "active": 180,
+          "frozen": 155,
+          "compression": 0.46268653869628906
+        },
+        {
+          "step": 300,
+          "seq_len": 345,
+          "active": 200,
+          "frozen": 145,
+          "compression": 0.42028987407684326
+        },
+        {
+          "step": 310,
+          "seq_len": 355,
+          "active": 194,
+          "frozen": 161,
+          "compression": 0.45352113246917725
+        },
+        {
+          "step": 320,
+          "seq_len": 365,
+          "active": 189,
+          "frozen": 176,
+          "compression": 0.482191801071167
+        },
+        {
+          "step": 330,
+          "seq_len": 375,
+          "active": 206,
+          "frozen": 169,
+          "compression": 0.4506666660308838
+        },
+        {
+          "step": 340,
+          "seq_len": 385,
+          "active": 210,
+          "frozen": 175,
+          "compression": 0.45454543828964233
+        },
+        {
+          "step": 350,
+          "seq_len": 395,
+          "active": 210,
+          "frozen": 185,
+          "compression": 0.46835440397262573
+        },
+        {
+          "step": 360,
+          "seq_len": 405,
+          "active": 220,
+          "frozen": 185,
+          "compression": 0.45679014921188354
+        },
+        {
+          "step": 370,
+          "seq_len": 415,
+          "active": 229,
+          "frozen": 186,
+          "compression": 0.4481927752494812
+        },
+        {
+          "step": 380,
+          "seq_len": 425,
+          "active": 224,
+          "frozen": 201,
+          "compression": 0.47294116020202637
+        },
+        {
+          "step": 390,
+          "seq_len": 435,
+          "active": 241,
+          "frozen": 194,
+          "compression": 0.44597703218460083
+        },
+        {
+          "step": 400,
+          "seq_len": 445,
+          "active": 244,
+          "frozen": 201,
+          "compression": 0.45168536901474
+        },
+        {
+          "step": 410,
+          "seq_len": 455,
+          "active": 242,
+          "frozen": 213,
+          "compression": 0.4681318402290344
+        },
+        {
+          "step": 420,
+          "seq_len": 465,
+          "active": 261,
+          "frozen": 204,
+          "compression": 0.43870967626571655
+        },
+        {
+          "step": 430,
+          "seq_len": 475,
+          "active": 255,
+          "frozen": 220,
+          "compression": 0.46315789222717285
+        },
+        {
+          "step": 440,
+          "seq_len": 485,
+          "active": 282,
+          "frozen": 203,
+          "compression": 0.41855669021606445
+        },
+        {
+          "step": 450,
+          "seq_len": 495,
+          "active": 268,
+          "frozen": 227,
+          "compression": 0.45858585834503174
+        },
+        {
+          "step": 460,
+          "seq_len": 505,
+          "active": 279,
+          "frozen": 226,
+          "compression": 0.4475247263908386
+        },
+        {
+          "step": 470,
+          "seq_len": 515,
+          "active": 275,
+          "frozen": 240,
+          "compression": 0.4660193920135498
+        },
+        {
+          "step": 480,
+          "seq_len": 525,
+          "active": 300,
+          "frozen": 225,
+          "compression": 0.4285714030265808
+        },
+        {
+          "step": 490,
+          "seq_len": 535,
+          "active": 287,
+          "frozen": 248,
+          "compression": 0.46355140209198
+        },
+        {
+          "step": 499,
+          "seq_len": 544,
+          "active": 301,
+          "frozen": 243,
+          "compression": 0.4466911554336548
+        }
+      ],
+      "method": "asrkf",
+      "tau": 100,
+      "text_preview": " Building a web application from scratch can be a daunting task, but with the right tools and guidance, it can be a rewarding experience. In this tutorial, we will walk through the process of building"
+    },
+    "Aggressive": {
+      "n_generated": 500,
+      "time_s": 15.742092370986938,
+      "tok_per_sec": 31.761978536062475,
+      "compression": 0.4944853186607361,
+      "total_tokens": 544,
+      "active": 275,
+      "frozen": 269,
+      "timeline": [
+        {
+          "step": 0,
+          "seq_len": 45,
+          "active": 39,
+          "frozen": 6,
+          "compression": 0.13333332538604736
+        },
+        {
+          "step": 10,
+          "seq_len": 55,
+          "active": 50,
+          "frozen": 5,
+          "compression": 0.09090906381607056
+        },
+        {
+          "step": 20,
+          "seq_len": 65,
+          "active": 54,
+          "frozen": 11,
+          "compression": 0.16923075914382935
+        },
+        {
+          "step": 30,
+          "seq_len": 75,
+          "active": 59,
+          "frozen": 16,
+          "compression": 0.21333330869674683
+        },
+        {
+          "step": 40,
+          "seq_len": 85,
+          "active": 55,
+          "frozen": 30,
+          "compression": 0.3529411554336548
+        },
+        {
+          "step": 50,
+          "seq_len": 95,
+          "active": 60,
+          "frozen": 35,
+          "compression": 0.3684210777282715
+        },
+        {
+          "step": 60,
+          "seq_len": 105,
+          "active": 64,
+          "frozen": 41,
+          "compression": 0.39047616720199585
+        },
+        {
+          "step": 70,
+          "seq_len": 115,
+          "active": 72,
+          "frozen": 43,
+          "compression": 0.373913049697876
+        },
+        {
+          "step": 80,
+          "seq_len": 125,
+          "active": 77,
+          "frozen": 48,
+          "compression": 0.3840000033378601
+        },
+        {
+          "step": 90,
+          "seq_len": 135,
+          "active": 80,
+          "frozen": 55,
+          "compression": 0.40740740299224854
+        },
+        {
+          "step": 100,
+          "seq_len": 145,
+          "active": 95,
+          "frozen": 50,
+          "compression": 0.3448275923728943
+        },
+        {
+          "step": 110,
+          "seq_len": 155,
+          "active": 98,
+          "frozen": 57,
+          "compression": 0.3677419424057007
+        },
+        {
+          "step": 120,
+          "seq_len": 165,
+          "active": 101,
+          "frozen": 64,
+          "compression": 0.38787877559661865
+        },
+        {
+          "step": 130,
+          "seq_len": 175,
+          "active": 106,
+          "frozen": 69,
+          "compression": 0.39428573846817017
+        },
+        {
+          "step": 140,
+          "seq_len": 185,
+          "active": 104,
+          "frozen": 81,
+          "compression": 0.4378378391265869
+        },
+        {
+          "step": 150,
+          "seq_len": 195,
+          "active": 116,
+          "frozen": 79,
+          "compression": 0.4051281809806824
+        },
+        {
+          "step": 160,
+          "seq_len": 205,
+          "active": 114,
+          "frozen": 91,
+          "compression": 0.4439024329185486
+        },
+        {
+          "step": 170,
+          "seq_len": 215,
+          "active": 123,
+          "frozen": 92,
+          "compression": 0.42790699005126953
+        },
+        {
+          "step": 180,
+          "seq_len": 225,
+          "active": 121,
+          "frozen": 104,
+          "compression": 0.46222221851348877
+        },
+        {
+          "step": 190,
+          "seq_len": 235,
+          "active": 116,
+          "frozen": 119,
+          "compression": 0.506382942199707
+        },
+        {
+          "step": 200,
+          "seq_len": 245,
+          "active": 140,
+          "frozen": 105,
+          "compression": 0.4285714030265808
+        },
+        {
+          "step": 210,
+          "seq_len": 255,
+          "active": 130,
+          "frozen": 125,
+          "compression": 0.4901960492134094
+        },
+        {
+          "step": 220,
+          "seq_len": 265,
+          "active": 143,
+          "frozen": 122,
+          "compression": 0.4603773355484009
+        },
+        {
+          "step": 230,
+          "seq_len": 275,
+          "active": 147,
+          "frozen": 128,
+          "compression": 0.4654545187950134
+        },
+        {
+          "step": 240,
+          "seq_len": 285,
+          "active": 155,
+          "frozen": 130,
+          "compression": 0.45614033937454224
+        },
+        {
+          "step": 250,
+          "seq_len": 295,
+          "active": 148,
+          "frozen": 147,
+          "compression": 0.498305082321167
+        },
+        {
+          "step": 260,
+          "seq_len": 305,
+          "active": 163,
+          "frozen": 142,
+          "compression": 0.465573787689209
+        },
+        {
+          "step": 270,
+          "seq_len": 315,
+          "active": 164,
+          "frozen": 151,
+          "compression": 0.4793650507926941
+        },
+        {
+          "step": 280,
+          "seq_len": 325,
+          "active": 169,
+          "frozen": 156,
+          "compression": 0.48000001907348633
+        },
+        {
+          "step": 290,
+          "seq_len": 335,
+          "active": 176,
+          "frozen": 159,
+          "compression": 0.4746268391609192
+        },
+        {
+          "step": 300,
+          "seq_len": 345,
+          "active": 183,
+          "frozen": 162,
+          "compression": 0.469565212726593
+        },
+        {
+          "step": 310,
+          "seq_len": 355,
+          "active": 205,
+          "frozen": 150,
+          "compression": 0.422535240650177
+        },
+        {
+          "step": 320,
+          "seq_len": 365,
+          "active": 200,
+          "frozen": 165,
+          "compression": 0.45205479860305786
+        },
+        {
+          "step": 330,
+          "seq_len": 375,
+          "active": 202,
+          "frozen": 173,
+          "compression": 0.46133333444595337
+        },
+        {
+          "step": 340,
+          "seq_len": 385,
+          "active": 207,
+          "frozen": 178,
+          "compression": 0.4623376727104187
+        },
+        {
+          "step": 350,
+          "seq_len": 395,
+          "active": 220,
+          "frozen": 175,
+          "compression": 0.4430379867553711
+        },
+        {
+          "step": 360,
+          "seq_len": 405,
+          "active": 213,
+          "frozen": 192,
+          "compression": 0.4740740656852722
+        },
+        {
+          "step": 370,
+          "seq_len": 415,
+          "active": 209,
+          "frozen": 206,
+          "compression": 0.49638551473617554
+        },
+        {
+          "step": 380,
+          "seq_len": 425,
+          "active": 220,
+          "frozen": 205,
+          "compression": 0.4823529124259949
+        },
+        {
+          "step": 390,
+          "seq_len": 435,
+          "active": 226,
+          "frozen": 209,
+          "compression": 0.4804597496986389
+        },
+        {
+          "step": 400,
+          "seq_len": 445,
+          "active": 240,
+          "frozen": 205,
+          "compression": 0.4606741666793823
+        },
+        {
+          "step": 410,
+          "seq_len": 455,
+          "active": 244,
+          "frozen": 211,
+          "compression": 0.46373623609542847
+        },
+        {
+          "step": 420,
+          "seq_len": 465,
+          "active": 251,
+          "frozen": 214,
+          "compression": 0.4602150321006775
+        },
+        {
+          "step": 430,
+          "seq_len": 475,
+          "active": 255,
+          "frozen": 220,
+          "compression": 0.46315789222717285
+        },
+        {
+          "step": 440,
+          "seq_len": 485,
+          "active": 241,
+          "frozen": 244,
+          "compression": 0.5030927658081055
+        },
+        {
+          "step": 450,
+          "seq_len": 495,
+          "active": 262,
+          "frozen": 233,
+          "compression": 0.4707070589065552
+        },
+        {
+          "step": 460,
+          "seq_len": 505,
+          "active": 275,
+          "frozen": 230,
+          "compression": 0.4554455280303955
+        },
+        {
+          "step": 470,
+          "seq_len": 515,
+          "active": 259,
+          "frozen": 256,
+          "compression": 0.49708735942840576
+        },
+        {
+          "step": 480,
+          "seq_len": 525,
+          "active": 269,
+          "frozen": 256,
+          "compression": 0.4876190423965454
+        },
+        {
+          "step": 490,
+          "seq_len": 535,
+          "active": 285,
+          "frozen": 250,
+          "compression": 0.4672897458076477
+        },
+        {
+          "step": 499,
+          "seq_len": 544,
+          "active": 275,
+          "frozen": 269,
+          "compression": 0.4944853186607361
+        }
+      ],
+      "method": "asrkf",
+      "tau": 1000,
+      "text_preview": " Building a web application from scratch can be a daunting task, but with the right tools and guidance, it can be a rewarding experience. In this tutorial, we will walk through the process of building"
+    }
+  },
+  "perplexity": {
+    "Baseline": 6.79196538331214,
+    "ASR-KF Light": 7.36216209081555,
+    "ASR-KF Moderate": 8.737747947961187,
+    "ASR-KF Aggressive": 9.637535083119468,
+    "ASR-KF_comp": {
+      "ASR-KF Light": 0.1367301127874453,
+      "ASR-KF Moderate": 0.445312157696518,
+      "ASR-KF Aggressive": 0.521349487899711
+    },
+    "H2O_curve": [
+      {
+        "budget": 1536,
+        "ppl": 6.981310852208784,
+        "compression": 0.569317560024317
+      },
+      {
+        "budget": 2048,
+        "ppl": 6.9452225361986075,
+        "compression": 0.4804877963902806
+      },
+      {
+        "budget": 3072,
+        "ppl": 6.902152878655359,
+        "compression": 0.3389978515101054
+      },
+      {
+        "budget": 4096,
+        "ppl": 6.870058636623814,
+        "compression": 0.23229493315483915
+      },
+      {
+        "budget": 6144,
+        "ppl": 6.796566912457268,
+        "compression": 0.09124524265287526
+      }
+    ],
+    "StreamingLLM_curve": [
+      {
+        "budget": 1536,
+        "ppl": 7.003495614247164,
+        "compression": 0.5695061536213031
+      },
+      {
+        "budget": 2048,
+        "ppl": 6.840116343772926,
+        "compression": 0.4806476270402023
+      },
+      {
+        "budget": 3072,
+        "ppl": 6.745217341660264,
+        "compression": 0.33911713973189056
+      },
+      {
+        "budget": 4096,
+        "ppl": 6.761324252749683,
+        "compression": 0.23238545436130165
+      },
+      {
+        "budget": 6144,
+        "ppl": 6.7695356660071315,
+        "compression": 0.09129521736261173
+      }
+    ]
+  },
+  "quality_metrics": {
+    "Baseline": {
+      "bertscore_mean_f1": 1.0,
+      "bertscore_per_prompt": [
+        1.0,
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0,
+        1.0,
+        0.9999999403953552,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9999999403953552,
+        1.0,
+        0.9999999403953552,
+        0.9999999403953552,
+        0.9999999403953552,
+        1.0,
+        0.9999998807907104
+      ],
+      "rougel_mean": 1.0,
+      "rougel_per_prompt": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "compression": 0.0
+    },
+    "ASR-KF Moderate": {
+      "bertscore_mean_f1": 0.9127777218818665,
+      "bertscore_per_prompt": [
+        0.9281620383262634,
+        0.9093551635742188,
+        0.9240573048591614,
+        0.8833485245704651,
+        0.9262141585350037,
+        0.902254045009613,
+        0.9711245894432068,
+        0.9093655347824097,
+        0.9298834204673767,
+        0.899596095085144,
+        0.9521054625511169,
+        0.8863338828086853,
+        0.8916486501693726,
+        0.8603414297103882,
+        0.8751679062843323,
+        0.922053873538971,
+        0.9576744437217712,
+        0.9116527438163757,
+        0.9133404493331909,
+        0.9018745422363281
+      ],
+      "rougel_mean": 0.5065370748015331,
+      "rougel_per_prompt": [
+        0.5551601423487544,
+        0.44025157232704404,
+        0.5302593659942363,
+        0.35542168674698793,
+        0.49374999999999997,
+        0.7685185185185186,
+        0.8311688311688311,
+        0.4682080924855492,
+        0.5171339563862928,
+        0.5573770491803278,
+        0.643312101910828,
+        0.3236994219653179,
+        0.3522012578616352,
+        0.32191780821917804,
+        0.31858407079646023,
+        0.5448028673835126,
+        0.782608695652174,
+        0.4941176470588235,
+        0.3292181069958848,
+        0.503030303030303
+      ],
+      "compression": 0.40321694910526273
+    },
+    "H2O": {
+      "bertscore_mean_f1": 0.9127777218818665,
+      "bertscore_per_prompt": [
+        0.9281620383262634,
+        0.9093551635742188,
+        0.9240573048591614,
+        0.8833485245704651,
+        0.9262141585350037,
+        0.902254045009613,
+        0.9711245894432068,
+        0.9093655347824097,
+        0.9298834204673767,
+        0.899596095085144,
+        0.9521054625511169,
+        0.8863338828086853,
+        0.8916486501693726,
+        0.8603414297103882,
+        0.8751679062843323,
+        0.922053873538971,
+        0.9576744437217712,
+        0.9116527438163757,
+        0.9133404493331909,
+        0.9018745422363281
+      ],
+      "rougel_mean": 0.5065370748015331,
+      "rougel_per_prompt": [
+        0.5551601423487544,
+        0.44025157232704404,
+        0.5302593659942363,
+        0.35542168674698793,
+        0.49374999999999997,
+        0.7685185185185186,
+        0.8311688311688311,
+        0.4682080924855492,
+        0.5171339563862928,
+        0.5573770491803278,
+        0.643312101910828,
+        0.3236994219653179,
+        0.3522012578616352,
+        0.32191780821917804,
+        0.31858407079646023,
+        0.5448028673835126,
+        0.782608695652174,
+        0.4941176470588235,
+        0.3292181069958848,
+        0.503030303030303
+      ],
+      "compression": 0.0
+    },
+    "StreamingLLM": {
+      "bertscore_mean_f1": 0.9127777218818665,
+      "bertscore_per_prompt": [
+        0.9281620383262634,
+        0.9093551635742188,
+        0.9240573048591614,
+        0.8833485245704651,
+        0.9262141585350037,
+        0.902254045009613,
+        0.9711245894432068,
+        0.9093655347824097,
+        0.9298834204673767,
+        0.899596095085144,
+        0.9521054625511169,
+        0.8863338828086853,
+        0.8916486501693726,
+        0.8603414297103882,
+        0.8751679062843323,
+        0.922053873538971,
+        0.9576744437217712,
+        0.9116527438163757,
+        0.9133404493331909,
+        0.9018745422363281
+      ],
+      "rougel_mean": 0.5065370748015331,
+      "rougel_per_prompt": [
+        0.5551601423487544,
+        0.44025157232704404,
+        0.5302593659942363,
+        0.35542168674698793,
+        0.49374999999999997,
+        0.7685185185185186,
+        0.8311688311688311,
+        0.4682080924855492,
+        0.5171339563862928,
+        0.5573770491803278,
+        0.643312101910828,
+        0.3236994219653179,
+        0.3522012578616352,
+        0.32191780821917804,
+        0.31858407079646023,
+        0.5448028673835126,
+        0.782608695652174,
+        0.4941176470588235,
+        0.3292181069958848,
+        0.503030303030303
+      ],
+      "compression": 0.0
+    }
+  },
+  "comparison": {
+    "Baseline": {
+      "compression": 0.0,
+      "bertscore_mean_f1": 1.0,
+      "rougel_mean": 1.0
+    },
+    "ASR-KF Moderate": {
+      "compression": 0.40321694910526273,
+      "bertscore_mean_f1": 0.9127777218818665,
+      "rougel_mean": 0.5065370748015331
+    },
+    "H2O": {
+      "compression": 0.0,
+      "bertscore_mean_f1": 0.9127777218818665,
+      "rougel_mean": 0.5065370748015331
+    },
+    "StreamingLLM": {
+      "compression": 0.0,
+      "bertscore_mean_f1": 0.9127777218818665,
+      "rougel_mean": 0.5065370748015331
+    }
+  },
+  "prompt_outputs": {
+    "prompt_0": {
+      "category": "factual",
+      "prompt": "Explain what photosynthesis is and why it is important for life on Earth.",
+      "baseline": " Photosynthesis is a process used by plants, algae, and some bacteria to convert light energy from the sun into chemical energy stored in glucose or other sugars. During this process, these organisms absorb carbon dioxide (CO2) from the atmosphere and water (H2O) from the soil, using sunlight as an ",
+      "asrkf_moderate": " Photosynthesis is a process used by plants, algae, and some bacteria to convert light energy from the sun into chemical energy stored in glucose, a sugar molecule. This process occurs primarily in the chloroplasts of plant cells, where chlorophyll, a green pigment, captures sunlight.\n\nDuring photos",
+      "h2o": " Photosynthesis is a process used by plants, algae, and some bacteria to convert light energy from the sun into chemical energy stored in glucose, a sugar molecule. This process occurs primarily in the chloroplasts of plant cells, where chlorophyll, a green pigment, captures sunlight.\n\nDuring photos",
+      "streamingllm": " Photosynthesis is a process used by plants, algae, and some bacteria to convert light energy from the sun into chemical energy stored in glucose, a sugar molecule. This process occurs primarily in the chloroplasts of plant cells, where chlorophyll, a green pigment, captures sunlight.\n\nDuring photos"
+    },
+    "prompt_1": {
+      "category": "factual",
+      "prompt": "Describe the main causes of World War I and its impact on Europe.",
+      "baseline": " The main causes of World War I were a complex interplay of factors, including nationalism, imperialism, militarism, and alliances. The assassination of Archduke Franz Ferdinand of Austria-Hungary by Gavrilo Princip, a Bosnian Serb nationalist, in 1914 was the immediate trigger for the war.\n\nThe all",
+      "asrkf_moderate": " The main causes of World War I were a complex interplay of factors, including nationalism, imperialism, militarism, and alliances. The assassination of Archduke Franz Ferdinand of Austria-Hungary by a Serbian nationalist in 1914 was the immediate trigger for the war, but the underlying tensions and",
+      "h2o": " The main causes of World War I were a complex interplay of factors, including nationalism, imperialism, militarism, and alliances. The assassination of Archduke Franz Ferdinand of Austria-Hungary by a Serbian nationalist in 1914 was the immediate trigger for the war, but the underlying tensions and",
+      "streamingllm": " The main causes of World War I were a complex interplay of factors, including nationalism, imperialism, militarism, and alliances. The assassination of Archduke Franz Ferdinand of Austria-Hungary by a Serbian nationalist in 1914 was the immediate trigger for the war, but the underlying tensions and"
+    },
+    "prompt_2": {
+      "category": "factual",
+      "prompt": "What is machine learning? Explain the difference between supervised and unsupervised learning.",
+      "baseline": " Machine learning is a subfield of artificial intelligence that involves building algorithms and models that can learn from and make predictions or decisions based on data. It enables computers to automatically improve their performance on a specific task over time without minimal human intervention",
+      "asrkf_moderate": " Machine learning is a subfield of artificial intelligence that involves the development of algorithms and statistical models that enable computer systems to improve their performance on a specific task through experience, without being explicitly programmed. In other words, machine learning is abou",
+      "h2o": " Machine learning is a subfield of artificial intelligence that involves the development of algorithms and statistical models that enable computer systems to improve their performance on a specific task through experience, without being explicitly programmed. In other words, machine learning is abou",
+      "streamingllm": " Machine learning is a subfield of artificial intelligence that involves the development of algorithms and statistical models that enable computer systems to improve their performance on a specific task through experience, without being explicitly programmed. In other words, machine learning is abou"
+    },
+    "prompt_3": {
+      "category": "factual",
+      "prompt": "Explain how a blockchain works and give two real-world applications.",
+      "baseline": " A blockchain is a decentralized, digital ledger that records transactions across multiple computers in such a way that the registered transactions cannot be altered retroactively. It operates on a peer-to-peer network where each participant has a copy of the entire blockchain. Each block in the cha",
+      "asrkf_moderate": " A blockchain is a decentralized, digital ledger that records transactions across a network of computers. It is a chain of blocks, where each block contains a list of transactions, and each block is linked to the previous one through a cryptographic hash. This creates a secure and transparent system",
+      "h2o": " A blockchain is a decentralized, digital ledger that records transactions across a network of computers. It is a chain of blocks, where each block contains a list of transactions, and each block is linked to the previous one through a cryptographic hash. This creates a secure and transparent system",
+      "streamingllm": " A blockchain is a decentralized, digital ledger that records transactions across a network of computers. It is a chain of blocks, where each block contains a list of transactions, and each block is linked to the previous one through a cryptographic hash. This creates a secure and transparent system"
+    },
+    "prompt_4": {
+      "category": "factual",
+      "prompt": "Describe the water cycle including evaporation, condensation, and precipitation.",
+      "baseline": " The water cycle is a continuous process that describes the movement of water on, above, and below the surface of the Earth. It involves several key steps: evaporation, condensation, and precipitation.\n\n1. Evaporation: This is the process where water changes from liquid to gas or vapor. It can occur",
+      "asrkf_moderate": " The water cycle, also known as the hydrological cycle, is is a continuous process by which water circulates through the Earth's atmosphere and environment. It involves several key steps, including evaporation, condensation, and precipitation.\n\n1. Evaporation: This is the process by which water chan",
+      "h2o": " The water cycle, also known as the hydrological cycle, is is a continuous process by which water circulates through the Earth's atmosphere and environment. It involves several key steps, including evaporation, condensation, and precipitation.\n\n1. Evaporation: This is the process by which water chan",
+      "streamingllm": " The water cycle, also known as the hydrological cycle, is is a continuous process by which water circulates through the Earth's atmosphere and environment. It involves several key steps, including evaporation, condensation, and precipitation.\n\n1. Evaporation: This is the process by which water chan"
+    },
+    "prompt_5": {
+      "category": "reasoning",
+      "prompt": "If a store offers 20% off and then an additional 15% off the sale price, what is the total discount? Show your reasoning.",
+      "baseline": " To determine the total discount when a store offers two successive discounts, we need to calculate the final price after both discounts are applied and then find the overall percentage discount from the original price.\n\nLet the original price of an item be \\( P \\).\n\n### Step 1: Apply the first disc",
+      "asrkf_moderate": " To determine the total discount when a store offers two successive discounts, we need to calculate the final price after both discounts and then find the overall percentage discount from the original price.\n\nLet the original price of the item be \\( P \\).\n\n1. **First Discount:**\n   - The first disco",
+      "h2o": " To determine the total discount when a store offers two successive discounts, we need to calculate the final price after both discounts and then find the overall percentage discount from the original price.\n\nLet the original price of the item be \\( P \\).\n\n1. **First Discount:**\n   - The first disco",
+      "streamingllm": " To determine the total discount when a store offers two successive discounts, we need to calculate the final price after both discounts and then find the overall percentage discount from the original price.\n\nLet the original price of the item be \\( P \\).\n\n1. **First Discount:**\n   - The first disco"
+    },
+    "prompt_6": {
+      "category": "reasoning",
+      "prompt": "A farmer has chickens and cows. There are 30 heads and 80 legs total. How many of each animal does the farmer have? Show your work.",
+      "baseline": " Let's denote the number of chickens as \\( c \\) and the number of cows as \\( k \\).\n\nWe know that:\n1. Each chicken has 1 head and 2 legs.\n2. Each cow has 1 head and 4 legs.\n\nFrom the problem, we can set up the following system of equations based on the given information:\n\n1. The total number of heads",
+      "asrkf_moderate": " Let's denote the number of chickens as \\( c \\) and the number of cows as \\( k \\).\n\nWe know the following:\n1. Each chicken has 1 head and 2 legs.\n2. Each cow has 1 head and 4 legs.\n\nFrom the problem, we have two equations based on the given information:\n\n1. The total number of heads:\n\\[ c + k = 31 \\",
+      "h2o": " Let's denote the number of chickens as \\( c \\) and the number of cows as \\( k \\).\n\nWe know the following:\n1. Each chicken has 1 head and 2 legs.\n2. Each cow has 1 head and 4 legs.\n\nFrom the problem, we have two equations based on the given information:\n\n1. The total number of heads:\n\\[ c + k = 31 \\",
+      "streamingllm": " Let's denote the number of chickens as \\( c \\) and the number of cows as \\( k \\).\n\nWe know the following:\n1. Each chicken has 1 head and 2 legs.\n2. Each cow has 1 head and 4 legs.\n\nFrom the problem, we have two equations based on the given information:\n\n1. The total number of heads:\n\\[ c + k = 31 \\"
+    },
+    "prompt_7": {
+      "category": "reasoning",
+      "prompt": "Explain the trolley problem in ethics and discuss two different philosophical perspectives on it.",
+      "baseline": " The trolley problem is a thought experiment in ethics that poses a scenario where a person must choose between taking action to save five people or doing nothing and allowing one person to die. The problem is often used to explore ethical theories and decision-making processes.\n\nThere are several v",
+      "asrkf_moderate": " The trolley problem is a thought experiment in ethics that poses a scenario where a person must choose between two morally difficult options. The scenario typically involves a runaway trolley that is is headed towards five people tied up on the tracks. The person is standing next to a lever that ca",
+      "h2o": " The trolley problem is a thought experiment in ethics that poses a scenario where a person must choose between two morally difficult options. The scenario typically involves a runaway trolley that is is headed towards five people tied up on the tracks. The person is standing next to a lever that ca",
+      "streamingllm": " The trolley problem is a thought experiment in ethics that poses a scenario where a person must choose between two morally difficult options. The scenario typically involves a runaway trolley that is is headed towards five people tied up on the tracks. The person is standing next to a lever that ca"
+    },
+    "prompt_8": {
+      "category": "reasoning",
+      "prompt": "What would happen to Earth's climate if the oceans suddenly disappeared? Describe at least three effects.",
+      "baseline": " If the oceans suddenly disappeared, it would have a profound and catastrophic impact on Earth's climate. Here are three key effects:\n\n1. **Extreme Temperature Fluctuations**: The oceans play a crucial role in regulating Earth's temperature by absorbing and distributing heat through ocean currents. ",
+      "asrkf_moderate": " If the oceans suddenly disappeared, Earth's climate would be drastically and dramatically altered. Here are three key effects:\n\n1. **Extreme Temperature Fluctuations**: The oceans play a crucial role in regulating Earth's temperature by absorbing and distributing heat. Without them, the planet woul",
+      "h2o": " If the oceans suddenly disappeared, Earth's climate would be drastically and dramatically altered. Here are three key effects:\n\n1. **Extreme Temperature Fluctuations**: The oceans play a crucial role in regulating Earth's temperature by absorbing and distributing heat. Without them, the planet woul",
+      "streamingllm": " If the oceans suddenly disappeared, Earth's climate would be drastically and dramatically altered. Here are three key effects:\n\n1. **Extreme Temperature Fluctuations**: The oceans play a crucial role in regulating Earth's temperature by absorbing and distributing heat. Without them, the planet woul"
+    },
+    "prompt_9": {
+      "category": "reasoning",
+      "prompt": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets? Explain step by step.",
+      "baseline": " Let's break down the problem step by step.\n\n### Step 1: Understand the given information\n- It takes 5 machines 5 minutes to make 5 widgets.\n\n### Step 2: Determine the rate of production for one machine\n- If 5 machines can produce 5 widgets in 5 minutes, then each machine produces:\n  \\[\n  \\frac{5 \\t",
+      "asrkf_moderate": " Let's break down the problem step by step to understand how many minutes it would take for 100 machines to make 100 widgets.\n\n### Step 1: Understand the given information\n- 5 machines take 5 minutes to make 5 widgets.\n\n### Step 2: Determine the rate of production\n- If 5 machines can make 5 widgets ",
+      "h2o": " Let's break down the problem step by step to understand how many minutes it would take for 100 machines to make 100 widgets.\n\n### Step 1: Understand the given information\n- 5 machines take 5 minutes to make 5 widgets.\n\n### Step 2: Determine the rate of production\n- If 5 machines can make 5 widgets ",
+      "streamingllm": " Let's break down the problem step by step to understand how many minutes it would take for 100 machines to make 100 widgets.\n\n### Step 1: Understand the given information\n- 5 machines take 5 minutes to make 5 widgets.\n\n### Step 2: Determine the rate of production\n- If 5 machines can make 5 widgets "
+    },
+    "prompt_10": {
+      "category": "summarization",
+      "prompt": "Summarize the key ideas of Darwin's theory of evolution by natural selection.",
+      "baseline": " Darwin's theory of evolution by natural selection is based on several key ideas:\n\n1. Variation: Individuals within a species exhibit variation in traits and characteristics.\n\n2. Inheritance: Traits can be passed down from parents to offspring.\n\n3. Overproduction: Populations tend to produce more of",
+      "asrkf_moderate": " Darwin's theory of evolution by natural selection is based on several key ideas:\n\n1. Variation: Individuals within a species exhibit variation in traits and characteristics.\n\n2. Inheritance: Traits can be passed down from parents to offspring.\n\n3. Overproduction: Populations tend to produce more of",
+      "h2o": " Darwin's theory of evolution by natural selection is based on several key ideas:\n\n1. Variation: Individuals within a species exhibit variation in traits and characteristics.\n\n2. Inheritance: Traits can be passed down from parents to offspring.\n\n3. Overproduction: Populations tend to produce more of",
+      "streamingllm": " Darwin's theory of evolution by natural selection is based on several key ideas:\n\n1. Variation: Individuals within a species exhibit variation in traits and characteristics.\n\n2. Inheritance: Traits can be passed down from parents to offspring.\n\n3. Overproduction: Populations tend to produce more of"
+    },
+    "prompt_11": {
+      "category": "summarization",
+      "prompt": "Explain the concept of supply and demand in economics with a concrete example.",
+      "baseline": " Supply and demand is a fundamental economic principle that describes how prices are determined in a market. The law of supply and demand states that the price of a good or service will rise when demand for it increases, and fall when supply increases.\n\nFor example, let's say there is a sudden incre",
+      "asrkf_moderate": " Supply and demand is a fundamental concept in economics that describes the interaction between the quantity of a good or service that suppliers are willing to provide and the quantity that consumers are willing to purchase. The law of supply and demand states that as the price of a good or service ",
+      "h2o": " Supply and demand is a fundamental concept in economics that describes the interaction between the quantity of a good or service that suppliers are willing to provide and the quantity that consumers are willing to purchase. The law of supply and demand states that as the price of a good or service ",
+      "streamingllm": " Supply and demand is a fundamental concept in economics that describes the interaction between the quantity of a good or service that suppliers are willing to provide and the quantity that consumers are willing to purchase. The law of supply and demand states that as the price of a good or service "
+    },
+    "prompt_12": {
+      "category": "summarization",
+      "prompt": "Describe how the human immune system fights off a viral infection, step by step.",
+      "baseline": " 1. Detection: The virus enters the body and infects cells, causing them to release signals that alert the immune system.\n2. Activation of innate immunity: White blood cells called macrophages and dendritic cells engulf and destroy the virus particles, then present viral antigens on their surface to",
+      "asrkf_moderate": " 1. Detection: The virus enters the body and infects cells, causing them to release viral particles. The infected cells also display viral proteins on their surface, which are recognized by the immune system.\n\n2. Activation of the innate immune response: The innate immune system is the first line of",
+      "h2o": " 1. Detection: The virus enters the body and infects cells, causing them to release viral particles. The infected cells also display viral proteins on their surface, which are recognized by the immune system.\n\n2. Activation of the innate immune response: The innate immune system is the first line of",
+      "streamingllm": " 1. Detection: The virus enters the body and infects cells, causing them to release viral particles. The infected cells also display viral proteins on their surface, which are recognized by the immune system.\n\n2. Activation of the innate immune response: The innate immune system is the first line of"
+    },
+    "prompt_13": {
+      "category": "summarization",
+      "prompt": "Explain the difference between classical computing and quantum computing in simple terms.",
+      "baseline": " Classical computing and quantum computing are two different approaches to processing information.\n\nClassical computing, which is we use every day, uses bits as the basic unit of data. A bit can be either a 0 or a 1. These bits are processed by transistors that switch on and off to perform calculati",
+      "asrkf_moderate": " Classical computing and quantum computing are two different approaches to processing information. Here's a simple explanation of the key differences:\n\n1. **Bits vs. Qubits**:\n   - **Classical Computing**: Uses bits (0 or 1) to represent information. A bit is like a light switch that can be either o",
+      "h2o": " Classical computing and quantum computing are two different approaches to processing information. Here's a simple explanation of the key differences:\n\n1. **Bits vs. Qubits**:\n   - **Classical Computing**: Uses bits (0 or 1) to represent information. A bit is like a light switch that can be either o",
+      "streamingllm": " Classical computing and quantum computing are two different approaches to processing information. Here's a simple explanation of the key differences:\n\n1. **Bits vs. Qubits**:\n   - **Classical Computing**: Uses bits (0 or 1) to represent information. A bit is like a light switch that can be either o"
+    },
+    "prompt_14": {
+      "category": "multi-hop",
+      "prompt": "The Nile River flows through Egypt. Egypt is in Africa. The Nile is the longest river in Africa. Based on these facts, describe the geographic significance of the Nile River.",
+      "baseline": " The Nile River holds significant geographic importance for several reasons:\n\n1. **Longestest River in Africa**: As the longest river in Africa, the Nile plays a crucial role in shaping the landscape and ecosystems of the region. Its vast length allows it to traverse diverse terrains, from the highl",
+      "asrkf_moderate": " The Nile River holds significant geographic importance, particularly for the region of northeastern Africa where it flows. As the longest river in Africa, it plays a crucial role in shaping the landscape, climate, and ecosystems of the surrounding areas. The river's annual flooding has historically",
+      "h2o": " The Nile River holds significant geographic importance, particularly for the region of northeastern Africa where it flows. As the longest river in Africa, it plays a crucial role in shaping the landscape, climate, and ecosystems of the surrounding areas. The river's annual flooding has historically",
+      "streamingllm": " The Nile River holds significant geographic importance, particularly for the region of northeastern Africa where it flows. As the longest river in Africa, it plays a crucial role in shaping the landscape, climate, and ecosystems of the surrounding areas. The river's annual flooding has historically"
+    },
+    "prompt_15": {
+      "category": "multi-hop",
+      "prompt": "Shakespeare was born in Stratford-upon-Avon in 1564 and wrote Hamlet around 1600. Hamlet is considered one of the greatest plays ever written. Using these facts, write a brief biography paragraph about Shakespeare.",
+      "baseline": " William Shakespeare, born in 1564 in the picturesque town of Stratford-upon-Avon, is widely regarded as one of the most influential and celebrated playwrights in the English language. His career flourished during the late 16th and early 17th centuries, and among his many works, \"Hamlet,\" written ar",
+      "asrkf_moderate": " William Shakespeare, born in 1564 in the picturesque town of Stratford-upon-Avon, is widely regarded as one of the most influential and celebrated playwrights in the English language. His career flourished in the early 17th century, and among his many masterpieces, Hamlet, written around 1600, stan",
+      "h2o": " William Shakespeare, born in 1564 in the picturesque town of Stratford-upon-Avon, is widely regarded as one of the most influential and celebrated playwrights in the English language. His career flourished in the early 17th century, and among his many masterpieces, Hamlet, written around 1600, stan",
+      "streamingllm": " William Shakespeare, born in 1564 in the picturesque town of Stratford-upon-Avon, is widely regarded as one of the most influential and celebrated playwrights in the English language. His career flourished in the early 17th century, and among his many masterpieces, Hamlet, written around 1600, stan"
+    },
+    "prompt_16": {
+      "category": "multi-hop",
+      "prompt": "The speed of light is 300,000 km/s. The Sun is 150 million km from Earth. How long does sunlight take to reach Earth? Then explain why this matters for space communication.",
+      "baseline": " To determine how long it takes for sunlight to travel from the Sun to Earth, we can use the formula:\n\n\\[\n\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}\n\\]\n\nGiven:\n- Distance from the Sun to Earth: \\( d = 150 \\) million kilometers (or \\( 150 \\times 10^6 \\) km)\n- Speed of light: \\( c = 300,000 \\)",
+      "asrkf_moderate": " To determine how long it takes for sunlight to reach Earth, we can use the formula for time, which is:\n\n\\[\n\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}\n\\]\n\nGiven:\n- The distance from the Sun to Earth is \\(150 \\times 10^6 \\, \\text{km}\\).\n- The speed of light is \\(300,000 \\, \\text{km/s}\\).\n\nNow",
+      "h2o": " To determine how long it takes for sunlight to reach Earth, we can use the formula for time, which is:\n\n\\[\n\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}\n\\]\n\nGiven:\n- The distance from the Sun to Earth is \\(150 \\times 10^6 \\, \\text{km}\\).\n- The speed of light is \\(300,000 \\, \\text{km/s}\\).\n\nNow",
+      "streamingllm": " To determine how long it takes for sunlight to reach Earth, we can use the formula for time, which is:\n\n\\[\n\\text{Time} = \\frac{\\text{Distance}}{\\text{Speed}}\n\\]\n\nGiven:\n- The distance from the Sun to Earth is \\(150 \\times 10^6 \\, \\text{km}\\).\n- The speed of light is \\(300,000 \\, \\text{km/s}\\).\n\nNow"
+    },
+    "prompt_17": {
+      "category": "creative",
+      "prompt": "Write a short fable about a fox who learns the value of patience. Include a moral at the end.",
+      "baseline": " Once upon a time, in a lush green forest, there lived a sly and cunning fox named Felix. Felix was known for his quick wit and sharp tongue, but he lacked one important trait: patience.\n\nOne day a sunny afternoon, Felix came across a large, juicy melon that had fallen from a tree. The melon was so ",
+      "asrkf_moderate": " Once upon a time, in a lush green forest, there lived a sly and cunning fox named Felix. Felix was known for his quick wit and sharp tongue, but he was also known for his impatience. He would often rush into things without of the fear of missing out or the desire to get things done quickly.\n\nOne da",
+      "h2o": " Once upon a time, in a lush green forest, there lived a sly and cunning fox named Felix. Felix was known for his quick wit and sharp tongue, but he was also known for his impatience. He would often rush into things without of the fear of missing out or the desire to get things done quickly.\n\nOne da",
+      "streamingllm": " Once upon a time, in a lush green forest, there lived a sly and cunning fox named Felix. Felix was known for his quick wit and sharp tongue, but he was also known for his impatience. He would often rush into things without of the fear of missing out or the desire to get things done quickly.\n\nOne da"
+    },
+    "prompt_18": {
+      "category": "creative",
+      "prompt": "Write a brief product description for an innovative AI-powered smart home thermostat that learns user preferences and saves energy.",
+      "baseline": " Introducing the SmartTherm AI Thermostat - the ultimate solution for energy-efficient and personalized home comfort. With advanced machine learning algorithms, this innovative device adapts to your unique heating and cooling preferences, ensuring you always have the perfect temperature without mini",
+      "asrkf_moderate": " Introducing the SmartTherm AI Thermostat - the ultimate solution for energy-efficient and personalized home comfort. With advanced machine learning algorithms, this innovative thermostat learns your temperature preferences and adjusts accordingly, ensuring a comfortable environment at all times. It",
+      "h2o": " Introducing the SmartTherm AI Thermostat - the ultimate solution for energy-efficient and personalized home comfort. With advanced machine learning algorithms, this innovative thermostat learns your temperature preferences and adjusts accordingly, ensuring a comfortable environment at all times. It",
+      "streamingllm": " Introducing the SmartTherm AI Thermostat - the ultimate solution for energy-efficient and personalized home comfort. With advanced machine learning algorithms, this innovative thermostat learns your temperature preferences and adjusts accordingly, ensuring a comfortable environment at all times. It"
+    },
+    "prompt_19": {
+      "category": "creative",
+      "prompt": "Compose a short motivational speech about perseverance in the face of setbacks and challenges.",
+      "baseline": " Ladies and gentlemen, esteemed guests, and fellow dreamers,\n\nToday, I stand before you to share a message that has been with me through thick and thin \u2013 the power of perseverance in the face of setbacks and challenges.\n\nLife is a journey filled with ups and downs, twists and turns. It's easy to get",
+      "asrkf_moderate": " Ladies and gentlemen, esteemed guests, and fellow dreamers,\n\nToday, I stand before you to share a message that has been with me through thick and thin, through the darkest of nights and the brightest of days. It is the message of perseverance, the unwavering spirit that propels us forward, even whe",
+      "h2o": " Ladies and gentlemen, esteemed guests, and fellow dreamers,\n\nToday, I stand before you to share a message that has been with me through thick and thin, through the darkest of nights and the brightest of days. It is the message of perseverance, the unwavering spirit that propels us forward, even whe",
+      "streamingllm": " Ladies and gentlemen, esteemed guests, and fellow dreamers,\n\nToday, I stand before you to share a message that has been with me through thick and thin, through the darkest of nights and the brightest of days. It is the message of perseverance, the unwavering spirit that propels us forward, even whe"
+    }
+  },
+  "h2o_tok_s": 31.67475331316637,
+  "streaming_tok_s": 32.39436641474419,
+  "scaling": {
+    "Light": [
+      {
+        "target_len": 1024,
+        "actual_generated": 1024,
+        "seq_len": 1103,
+        "active": 928,
+        "frozen": 175,
+        "compression": 0.1586582064628601,
+        "tok_per_sec": 31.194760175871803,
+        "timeline": [
+          {
+            "generated": 100,
+            "seq_len": 179,
+            "active": 145,
+            "frozen": 34,
+            "compression": 0.18994414806365967
+          },
+          {
+            "generated": 200,
+            "seq_len": 279,
+            "active": 236,
+            "frozen": 43,
+            "compression": 0.15412187576293945
+          },
+          {
+            "generated": 300,
+            "seq_len": 379,
+            "active": 318,
+            "frozen": 61,
+            "compression": 0.16094988584518433
+          },
+          {
+            "generated": 400,
+            "seq_len": 479,
+            "active": 404,
+            "frozen": 75,
+            "compression": 0.1565762162208557
+          },
+          {
+            "generated": 500,
+            "seq_len": 579,
+            "active": 469,
+            "frozen": 110,
+            "compression": 0.18998271226882935
+          },
+          {
+            "generated": 600,
+            "seq_len": 679,
+            "active": 556,
+            "frozen": 123,
+            "compression": 0.18114876747131348
+          },
+          {
+            "generated": 700,
+            "seq_len": 779,
+            "active": 655,
+            "frozen": 124,
+            "compression": 0.15917843580245972
+          },
+          {
+            "generated": 800,
+            "seq_len": 879,
+            "active": 724,
+            "frozen": 155,
+            "compression": 0.17633676528930664
+          },
+          {
+            "generated": 900,
+            "seq_len": 979,
+            "active": 820,
+            "frozen": 159,
+            "compression": 0.16241061687469482
+          },
+          {
+            "generated": 1000,
+            "seq_len": 1079,
+            "active": 895,
+            "frozen": 184,
+            "compression": 0.17052829265594482
+          },
+          {
+            "generated": 1024,
+            "seq_len": 1103,
+            "active": 928,
+            "frozen": 175,
+            "compression": 0.1586582064628601
+          }
+        ]
+      },
+      {
+        "target_len": 2048,
+        "actual_generated": 2048,
+        "seq_len": 2127,
+        "active": 1807,
+        "frozen": 320,
+        "compression": 0.15044665336608887,
+        "tok_per_sec": 30.37210275026364,
+        "timeline": [
+          {
+            "generated": 100,
+            "seq_len": 179,
+            "active": 147,
+            "frozen": 32,
+            "compression": 0.17877095937728882
+          },
+          {
+            "generated": 200,
+            "seq_len": 279,
+            "active": 230,
+            "frozen": 49,
+            "compression": 0.1756272315979004
+          },
+          {
+            "generated": 300,
+            "seq_len": 379,
+            "active": 314,
+            "frozen": 65,
+            "compression": 0.1715039610862732
+          },
+          {
+            "generated": 400,
+            "seq_len": 479,
+            "active": 410,
+            "frozen": 69,
+            "compression": 0.14405012130737305
+          },
+          {
+            "generated": 500,
+            "seq_len": 579,
+            "active": 486,
+            "frozen": 93,
+            "compression": 0.1606217622756958
+          },
+          {
+            "generated": 600,
+            "seq_len": 679,
+            "active": 559,
+            "frozen": 120,
+            "compression": 0.17673051357269287
+          },
+          {
+            "generated": 700,
+            "seq_len": 779,
+            "active": 665,
+            "frozen": 114,
+            "compression": 0.1463414430618286
+          },
+          {
+            "generated": 800,
+            "seq_len": 879,
+            "active": 735,
+            "frozen": 144,
+            "compression": 0.16382253170013428
+          },
+          {
+            "generated": 900,
+            "seq_len": 979,
+            "active": 825,
+            "frozen": 154,
+            "compression": 0.15730339288711548
+          },
+          {
+            "generated": 1000,
+            "seq_len": 1079,
+            "active": 909,
+            "frozen": 170,
+            "compression": 0.1575533151626587
+          },
+          {
+            "generated": 1100,
+            "seq_len": 1179,
+            "active": 1002,
+            "frozen": 177,
+            "compression": 0.15012723207473755
+          },
+          {
+            "generated": 1200,
+            "seq_len": 1279,
+            "active": 1074,
+            "frozen": 205,
+            "compression": 0.1602814793586731
+          },
+          {
+            "generated": 1300,
+            "seq_len": 1379,
+            "active": 1158,
+            "frozen": 221,
+            "compression": 0.16026103496551514
+          },
+          {
+            "generated": 1400,
+            "seq_len": 1479,
+            "active": 1264,
+            "frozen": 215,
+            "compression": 0.1453685164451599
+          },
+          {
+            "generated": 1500,
+            "seq_len": 1579,
+            "active": 1339,
+            "frozen": 240,
+            "compression": 0.15199494361877441
+          },
+          {
+            "generated": 1600,
+            "seq_len": 1679,
+            "active": 1433,
+            "frozen": 246,
+            "compression": 0.14651578664779663
+          },
+          {
+            "generated": 1700,
+            "seq_len": 1779,
+            "active": 1523,
+            "frozen": 256,
+            "compression": 0.1439010500907898
+          },
+          {
+            "generated": 1800,
+            "seq_len": 1879,
+            "active": 1599,
+            "frozen": 280,
+            "compression": 0.1490154266357422
+          },
+          {
+            "generated": 1900,
+            "seq_len": 1979,
+            "active": 1656,
+            "frozen": 323,
+            "compression": 0.16321372985839844
+          },
+          {
+            "generated": 2000,
+            "seq_len": 2079,
+            "active": 1795,
+            "frozen": 284,
+            "compression": 0.13660413026809692
+          },
+          {
+            "generated": 2048,
+            "seq_len": 2127,
+            "active": 1807,
+            "frozen": 320,
+            "compression": 0.15044665336608887
+          }
+        ]
+      },
+      {
+        "target_len": 4096,
+        "actual_generated": 4096,
+        "seq_len": 4175,
+        "active": 3590,
+        "frozen": 585,
+        "compression": 0.140119731426239,
+        "tok_per_sec": 28.828939578467317,
+        "timeline": [
+          {
+            "generated": 100,
+            "seq_len": 179,
+            "active": 137,
+            "frozen": 42,
+            "compression": 0.2346368432044983
+          },
+          {
+            "generated": 200,
+            "seq_len": 279,
+            "active": 213,
+            "frozen": 66,
+            "compression": 0.23655915260314941
+          },
+          {
+            "generated": 300,
+            "seq_len": 379,
+            "active": 323,
+            "frozen": 56,
+            "compression": 0.14775723218917847
+          },
+          {
+            "generated": 400,
+            "seq_len": 479,
+            "active": 392,
+            "frozen": 87,
+            "compression": 0.18162840604782104
+          },
+          {
+            "generated": 500,
+            "seq_len": 579,
+            "active": 474,
+            "frozen": 105,
+            "compression": 0.18134713172912598
+          },
+          {
+            "generated": 600,
+            "seq_len": 679,
+            "active": 573,
+            "frozen": 106,
+            "compression": 0.1561119556427002
+          },
+          {
+            "generated": 700,
+            "seq_len": 779,
+            "active": 641,
+            "frozen": 138,
+            "compression": 0.1771501898765564
+          },
+          {
+            "generated": 800,
+            "seq_len": 879,
+            "active": 754,
+            "frozen": 125,
+            "compression": 0.14220702648162842
+          },
+          {
+            "generated": 900,
+            "seq_len": 979,
+            "active": 816,
+            "frozen": 163,
+            "compression": 0.1664963960647583
+          },
+          {
+            "generated": 1000,
+            "seq_len": 1079,
+            "active": 903,
+            "frozen": 176,
+            "compression": 0.1631140112876892
+          },
+          {
+            "generated": 1100,
+            "seq_len": 1179,
+            "active": 984,
+            "frozen": 195,
+            "compression": 0.16539442539215088
+          },
+          {
+            "generated": 1200,
+            "seq_len": 1279,
+            "active": 1069,
+            "frozen": 210,
+            "compression": 0.16419076919555664
+          },
+          {
+            "generated": 1300,
+            "seq_len": 1379,
+            "active": 1157,
+            "frozen": 222,
+            "compression": 0.16098624467849731
+          },
+          {
+            "generated": 1400,
+            "seq_len": 1479,
+            "active": 1233,
+            "frozen": 246,
+            "compression": 0.16632860898971558
+          },
+          {
+            "generated": 1500,
+            "seq_len": 1579,
+            "active": 1332,
+            "frozen": 247,
+            "compression": 0.15642809867858887
+          },
+          {
+            "generated": 1600,
+            "seq_len": 1679,
+            "active": 1405,
+            "frozen": 274,
+            "compression": 0.16319239139556885
+          },
+          {
+            "generated": 1700,
+            "seq_len": 1779,
+            "active": 1529,
+            "frozen": 250,
+            "compression": 0.1405283808708191
+          },
+          {
+            "generated": 1800,
+            "seq_len": 1879,
+            "active": 1613,
+            "frozen": 266,
+            "compression": 0.14156466722488403
+          },
+          {
+            "generated": 1900,
+            "seq_len": 1979,
+            "active": 1682,
+            "frozen": 297,
+            "compression": 0.1500757932662964
+          },
+          {
+            "generated": 2000,
+            "seq_len": 2079,
+            "active": 1794,
+            "frozen": 285,
+            "compression": 0.13708513975143433
+          },
+          {
+            "generated": 2100,
+            "seq_len": 2179,
+            "active": 1890,
+            "frozen": 289,
+            "compression": 0.1326296329498291
+          },
+          {
+            "generated": 2200,
+            "seq_len": 2279,
+            "active": 1950,
+            "frozen": 329,
+            "compression": 0.14436155557632446
+          },
+          {
+            "generated": 2300,
+            "seq_len": 2379,
+            "active": 2039,
+            "frozen": 340,
+            "compression": 0.1429172158241272
+          },
+          {
+            "generated": 2400,
+            "seq_len": 2479,
+            "active": 2124,
+            "frozen": 355,
+            "compression": 0.14320290088653564
+          },
+          {
+            "generated": 2500,
+            "seq_len": 2579,
+            "active": 2237,
+            "frozen": 342,
+            "compression": 0.1326095461845398
+          },
+          {
+            "generated": 2600,
+            "seq_len": 2679,
+            "active": 2326,
+            "frozen": 353,
+            "compression": 0.13176560401916504
+          },
+          {
+            "generated": 2700,
+            "seq_len": 2779,
+            "active": 2407,
+            "frozen": 372,
+            "compression": 0.13386112451553345
+          },
+          {
+            "generated": 2800,
+            "seq_len": 2879,
+            "active": 2440,
+            "frozen": 439,
+            "compression": 0.1524835228919983
+          },
+          {
+            "generated": 2900,
+            "seq_len": 2979,
+            "active": 2563,
+            "frozen": 416,
+            "compression": 0.13964420557022095
+          },
+          {
+            "generated": 3000,
+            "seq_len": 3079,
+            "active": 2682,
+            "frozen": 397,
+            "compression": 0.1289379596710205
+          },
+          {
+            "generated": 3100,
+            "seq_len": 3179,
+            "active": 2731,
+            "frozen": 448,
+            "compression": 0.14092481136322021
+          },
+          {
+            "generated": 3200,
+            "seq_len": 3279,
+            "active": 2813,
+            "frozen": 466,
+            "compression": 0.1421164870262146
+          },
+          {
+            "generated": 3300,
+            "seq_len": 3379,
+            "active": 2931,
+            "frozen": 448,
+            "compression": 0.1325836181640625
+          },
+          {
+            "generated": 3400,
+            "seq_len": 3479,
+            "active": 2976,
+            "frozen": 503,
+            "compression": 0.14458179473876953
+          },
+          {
+            "generated": 3500,
+            "seq_len": 3579,
+            "active": 3093,
+            "frozen": 486,
+            "compression": 0.13579213619232178
+          },
+          {
+            "generated": 3600,
+            "seq_len": 3679,
+            "active": 3160,
+            "frozen": 519,
+            "compression": 0.14107096195220947
+          },
+          {
+            "generated": 3700,
+            "seq_len": 3779,
+            "active": 3233,
+            "frozen": 546,
+            "compression": 0.14448267221450806
+          },
+          {
+            "generated": 3800,
+            "seq_len": 3879,
+            "active": 3299,
+            "frozen": 580,
+            "compression": 0.1495230793952942
+          },
+          {
+            "generated": 3900,
+            "seq_len": 3979,
+            "active": 3397,
+            "frozen": 582,
+            "compression": 0.14626789093017578
+          },
+          {
+            "generated": 4000,
+            "seq_len": 4079,
+            "active": 3510,
+            "frozen": 569,
+            "compression": 0.13949495553970337
+          },
+          {
+            "generated": 4096,
+            "seq_len": 4175,
+            "active": 3590,
+            "frozen": 585,
+            "compression": 0.140119731426239
+          }
+        ]
+      }
+    ],
+    "Moderate": [
+      {
+        "target_len": 1024,
+        "actual_generated": 1024,
+        "seq_len": 1103,
+        "active": 608,
+        "frozen": 495,
+        "compression": 0.4487760663032532,
+        "tok_per_sec": 31.155193885289286,
+        "timeline": [
+          {
+            "generated": 100,
+            "seq_len": 179,
+            "active": 108,
+            "frozen": 71,
+            "compression": 0.3966480493545532
+          },
+          {
+            "generated": 200,
+            "seq_len": 279,
+            "active": 147,
+            "frozen": 132,
+            "compression": 0.47311830520629883
+          },
+          {
+            "generated": 300,
+            "seq_len": 379,
+            "active": 215,
+            "frozen": 164,
+            "compression": 0.4327176809310913
+          },
+          {
+            "generated": 400,
+            "seq_len": 479,
+            "active": 263,
+            "frozen": 216,
+            "compression": 0.45093947649002075
+          },
+          {
+            "generated": 500,
+            "seq_len": 579,
+            "active": 310,
+            "frozen": 269,
+            "compression": 0.46459412574768066
+          },
+          {
+            "generated": 600,
+            "seq_len": 679,
+            "active": 362,
+            "frozen": 317,
+            "compression": 0.4668630361557007
+          },
+          {
+            "generated": 700,
+            "seq_len": 779,
+            "active": 427,
+            "frozen": 352,
+            "compression": 0.4518613815307617
+          },
+          {
+            "generated": 800,
+            "seq_len": 879,
+            "active": 477,
+            "frozen": 402,
+            "compression": 0.4573378562927246
+          },
+          {
+            "generated": 900,
+            "seq_len": 979,
+            "active": 541,
+            "frozen": 438,
+            "compression": 0.44739532470703125
+          },
+          {
+            "generated": 1000,
+            "seq_len": 1079,
+            "active": 574,
+            "frozen": 505,
+            "compression": 0.46802592277526855
+          },
+          {
+            "generated": 1024,
+            "seq_len": 1103,
+            "active": 608,
+            "frozen": 495,
+            "compression": 0.4487760663032532
+          }
+        ]
+      },
+      {
+        "target_len": 2048,
+        "actual_generated": 2048,
+        "seq_len": 2127,
+        "active": 1174,
+        "frozen": 953,
+        "compression": 0.4480488896369934,
+        "tok_per_sec": 30.329579617350426,
+        "timeline": [
+          {
+            "generated": 100,
+            "seq_len": 179,
+            "active": 100,
+            "frozen": 79,
+            "compression": 0.4413408041000366
+          },
+          {
+            "generated": 200,
+            "seq_len": 279,
+            "active": 155,
+            "frozen": 124,
+            "compression": 0.4444444179534912
+          },
+          {
+            "generated": 300,
+            "seq_len": 379,
+            "active": 209,
+            "frozen": 170,
+            "compression": 0.4485487937927246
+          },
+          {
+            "generated": 400,
+            "seq_len": 479,
+            "active": 265,
+            "frozen": 214,
+            "compression": 0.44676411151885986
+          },
+          {
+            "generated": 500,
+            "seq_len": 579,
+            "active": 327,
+            "frozen": 252,
+            "compression": 0.4352331757545471
+          },
+          {
+            "generated": 600,
+            "seq_len": 679,
+            "active": 373,
+            "frozen": 306,
+            "compression": 0.4506627321243286
+          },
+          {
+            "generated": 700,
+            "seq_len": 779,
+            "active": 397,
+            "frozen": 382,
+            "compression": 0.49037230014801025
+          },
+          {
+            "generated": 800,
+            "seq_len": 879,
+            "active": 473,
+            "frozen": 406,
+            "compression": 0.46188849210739136
+          },
+          {
+            "generated": 900,
+            "seq_len": 979,
+            "active": 524,
+            "frozen": 455,
+            "compression": 0.4647599458694458
+          },
+          {
+            "generated": 1000,
+            "seq_len": 1079,
+            "active": 608,
+            "frozen": 471,
+            "compression": 0.43651527166366577
+          },
+          {
+            "generated": 1100,
+            "seq_len": 1179,
+            "active": 638,
+            "frozen": 541,
+            "compression": 0.45886343717575073
+          },
+          {
+            "generated": 1200,
+            "seq_len": 1279,
+            "active": 659,
+            "frozen": 620,
+            "compression": 0.48475372791290283
+          },
+          {
+            "generated": 1300,
+            "seq_len": 1379,
+            "active": 705,
+            "frozen": 674,
+            "compression": 0.48875999450683594
+          },
+          {
+            "generated": 1400,
+            "seq_len": 1479,
+            "active": 794,
+            "frozen": 685,
+            "compression": 0.4631507992744446
+          },
+          {
+            "generated": 1500,
+            "seq_len": 1579,
+            "active": 854,
+            "frozen": 725,
+            "compression": 0.45915138721466064
+          },
+          {
+            "generated": 1600,
+            "seq_len": 1679,
+            "active": 858,
+            "frozen": 821,
+            "compression": 0.48898154497146606
+          },
+          {
+            "generated": 1700,
+            "seq_len": 1779,
+            "active": 971,
+            "frozen": 808,
+            "compression": 0.4541877508163452
+          },
+          {
+            "generated": 1800,
+            "seq_len": 1879,
+            "active": 1028,
+            "frozen": 851,
+            "compression": 0.4529004693031311
+          },
+          {
+            "generated": 1900,
+            "seq_len": 1979,
+            "active": 1090,
+            "frozen": 889,
+            "compression": 0.4492167830467224
+          },
+          {
+            "generated": 2000,
+            "seq_len": 2079,
+            "active": 1126,
+            "frozen": 953,
+            "compression": 0.4583934545516968
+          },
+          {
+            "generated": 2048,
+            "seq_len": 2127,
+            "active": 1174,
+            "frozen": 953,
+            "compression": 0.4480488896369934
+          }
+        ]
+      },
+      {
+        "target_len": 4096,
+        "actual_generated": 4096,
+        "seq_len": 4175,
+        "active": 2305,
+        "frozen": 1870,
+        "compression": 0.44790416955947876,
+        "tok_per_sec": 28.784927397560434,
+        "timeline": [
+          {
+            "generated": 100,
+            "seq_len": 179,
+            "active": 102,
+            "frozen": 77,
+            "compression": 0.43016761541366577
+          },
+          {
+            "generated": 200,
+            "seq_len": 279,
+            "active": 158,
+            "frozen": 121,
+            "compression": 0.43369174003601074
+          },
+          {
+            "generated": 300,
+            "seq_len": 379,
+            "active": 219,
+            "frozen": 160,
+            "compression": 0.42216360569000244
+          },
+          {
+            "generated": 400,
+            "seq_len": 479,
+            "active": 266,
+            "frozen": 213,
+            "compression": 0.44467639923095703
+          },
+          {
+            "generated": 500,
+            "seq_len": 579,
+            "active": 326,
+            "frozen": 253,
+            "compression": 0.43696027994155884
+          },
+          {
+            "generated": 600,
+            "seq_len": 679,
+            "active": 362,
+            "frozen": 317,
+            "compression": 0.4668630361557007
+          },
+          {
+            "generated": 700,
+            "seq_len": 779,
+            "active": 433,
+            "frozen": 346,
+            "compression": 0.4441591501235962
+          },
+          {
+            "generated": 800,
+            "seq_len": 879,
+            "active": 456,
+            "frozen": 423,
+            "compression": 0.48122864961624146
+          },
+          {
+            "generated": 900,
+            "seq_len": 979,
+            "active": 534,
+            "frozen": 445,
+            "compression": 0.45454543828964233
+          },
+          {
+            "generated": 1000,
+            "seq_len": 1079,
+            "active": 596,
+            "frozen": 483,
+            "compression": 0.4476367235183716
+          },
+          {
+            "generated": 1100,
+            "seq_len": 1179,
+            "active": 636,
+            "frozen": 543,
+            "compression": 0.46055978536605835
+          },
+          {
+            "generated": 1200,
+            "seq_len": 1279,
+            "active": 687,
+            "frozen": 592,
+            "compression": 0.4628615975379944
+          },
+          {
+            "generated": 1300,
+            "seq_len": 1379,
+            "active": 712,
+            "frozen": 667,
+            "compression": 0.48368382453918457
+          },
+          {
+            "generated": 1400,
+            "seq_len": 1479,
+            "active": 808,
+            "frozen": 671,
+            "compression": 0.45368492603302
+          },
+          {
+            "generated": 1500,
+            "seq_len": 1579,
+            "active": 861,
+            "frozen": 718,
+            "compression": 0.4547181725502014
+          },
+          {
+            "generated": 1600,
+            "seq_len": 1679,
+            "active": 875,
+            "frozen": 804,
+            "compression": 0.4788564443588257
+          },
+          {
+            "generated": 1700,
+            "seq_len": 1779,
+            "active": 956,
+            "frozen": 823,
+            "compression": 0.462619423866272
+          },
+          {
+            "generated": 1800,
+            "seq_len": 1879,
+            "active": 1088,
+            "frozen": 791,
+            "compression": 0.42096859216690063
+          },
+          {
+            "generated": 1900,
+            "seq_len": 1979,
+            "active": 1126,
+            "frozen": 853,
+            "compression": 0.43102574348449707
+          },
+          {
+            "generated": 2000,
+            "seq_len": 2079,
+            "active": 1141,
+            "frozen": 938,
+            "compression": 0.4511784315109253
+          },
+          {
+            "generated": 2100,
+            "seq_len": 2179,
+            "active": 1187,
+            "frozen": 992,
+            "compression": 0.4552547335624695
+          },
+          {
+            "generated": 2200,
+            "seq_len": 2279,
+            "active": 1293,
+            "frozen": 986,
+            "compression": 0.43264591693878174
+          },
+          {
+            "generated": 2300,
+            "seq_len": 2379,
+            "active": 1335,
+            "frozen": 1044,
+            "compression": 0.438839852809906
+          },
+          {
+            "generated": 2400,
+            "seq_len": 2479,
+            "active": 1396,
+            "frozen": 1083,
+            "compression": 0.43686968088150024
+          },
+          {
+            "generated": 2500,
+            "seq_len": 2579,
+            "active": 1451,
+            "frozen": 1128,
+            "compression": 0.43737882375717163
+          },
+          {
+            "generated": 2600,
+            "seq_len": 2679,
+            "active": 1507,
+            "frozen": 1172,
+            "compression": 0.4374766945838928
+          },
+          {
+            "generated": 2700,
+            "seq_len": 2779,
+            "active": 1535,
+            "frozen": 1244,
+            "compression": 0.4476430416107178
+          },
+          {
+            "generated": 2800,
+            "seq_len": 2879,
+            "active": 1580,
+            "frozen": 1299,
+            "compression": 0.4511983394622803
+          },
+          {
+            "generated": 2900,
+            "seq_len": 2979,
+            "active": 1625,
+            "frozen": 1354,
+            "compression": 0.45451492071151733
+          },
+          {
+            "generated": 3000,
+            "seq_len": 3079,
+            "active": 1726,
+            "frozen": 1353,
+            "compression": 0.4394283890724182
+          },
+          {
+            "generated": 3100,
+            "seq_len": 3179,
+            "active": 1718,
+            "frozen": 1461,
+            "compression": 0.4595784544944763
+          },
+          {
+            "generated": 3200,
+            "seq_len": 3279,
+            "active": 1857,
+            "frozen": 1422,
+            "compression": 0.4336687922477722
+          },
+          {
+            "generated": 3300,
+            "seq_len": 3379,
+            "active": 1848,
+            "frozen": 1531,
+            "compression": 0.45309263467788696
+          },
+          {
+            "generated": 3400,
+            "seq_len": 3479,
+            "active": 1943,
+            "frozen": 1536,
+            "compression": 0.44150620698928833
+          },
+          {
+            "generated": 3500,
+            "seq_len": 3579,
+            "active": 2032,
+            "frozen": 1547,
+            "compression": 0.4322436451911926
+          },
+          {
+            "generated": 3600,
+            "seq_len": 3679,
+            "active": 2078,
+            "frozen": 1601,
+            "compression": 0.4351726174354553
+          },
+          {
+            "generated": 3700,
+            "seq_len": 3779,
+            "active": 2131,
+            "frozen": 1648,
+            "compression": 0.4360942244529724
+          },
+          {
+            "generated": 3800,
+            "seq_len": 3879,
+            "active": 2190,
+            "frozen": 1689,
+            "compression": 0.43542152643203735
+          },
+          {
+            "generated": 3900,
+            "seq_len": 3979,
+            "active": 2268,
+            "frozen": 1711,
+            "compression": 0.4300075173377991
+          },
+          {
+            "generated": 4000,
+            "seq_len": 4079,
+            "active": 2292,
+            "frozen": 1787,
+            "compression": 0.43809759616851807
+          },
+          {
+            "generated": 4096,
+            "seq_len": 4175,
+            "active": 2305,
+            "frozen": 1870,
+            "compression": 0.44790416955947876
+          }
+        ]
+      }
+    ],
+    "Aggressive": [
+      {
+        "target_len": 1024,
+        "actual_generated": 1024,
+        "seq_len": 1103,
+        "active": 552,
+        "frozen": 551,
+        "compression": 0.49954670667648315,
+        "tok_per_sec": 31.183820882834848,
+        "timeline": [
+          {
+            "generated": 100,
+            "seq_len": 179,
+            "active": 104,
+            "frozen": 75,
+            "compression": 0.4189944267272949
+          },
+          {
+            "generated": 200,
+            "seq_len": 279,
+            "active": 154,
+            "frozen": 125,
+            "compression": 0.44802868366241455
+          },
+          {
+            "generated": 300,
+            "seq_len": 379,
+            "active": 199,
+            "frozen": 180,
+            "compression": 0.47493404150009155
+          },
+          {
+            "generated": 400,
+            "seq_len": 479,
+            "active": 246,
+            "frozen": 233,
+            "compression": 0.4864300489425659
+          },
+          {
+            "generated": 500,
+            "seq_len": 579,
+            "active": 289,
+            "frozen": 290,
+            "compression": 0.5008635520935059
+          },
+          {
+            "generated": 600,
+            "seq_len": 679,
+            "active": 319,
+            "frozen": 360,
+            "compression": 0.5301914215087891
+          },
+          {
+            "generated": 700,
+            "seq_len": 779,
+            "active": 393,
+            "frozen": 386,
+            "compression": 0.49550706148147583
+          },
+          {
+            "generated": 800,
+            "seq_len": 879,
+            "active": 441,
+            "frozen": 438,
+            "compression": 0.49829351902008057
+          },
+          {
+            "generated": 900,
+            "seq_len": 979,
+            "active": 466,
+            "frozen": 513,
+            "compression": 0.5240041017532349
+          },
+          {
+            "generated": 1000,
+            "seq_len": 1079,
+            "active": 533,
+            "frozen": 546,
+            "compression": 0.5060241222381592
+          },
+          {
+            "generated": 1024,
+            "seq_len": 1103,
+            "active": 552,
+            "frozen": 551,
+            "compression": 0.49954670667648315
+          }
+        ]
+      },
+      {
+        "target_len": 2048,
+        "actual_generated": 2048,
+        "seq_len": 2127,
+        "active": 1020,
+        "frozen": 1107,
+        "compression": 0.5204513072967529,
+        "tok_per_sec": 30.40593905642028,
+        "timeline": [
+          {
+            "generated": 100,
+            "seq_len": 179,
+            "active": 104,
+            "frozen": 75,
+            "compression": 0.4189944267272949
+          },
+          {
+            "generated": 200,
+            "seq_len": 279,
+            "active": 148,
+            "frozen": 131,
+            "compression": 0.4695340394973755
+          },
+          {
+            "generated": 300,
+            "seq_len": 379,
+            "active": 200,
+            "frozen": 179,
+            "compression": 0.47229552268981934
+          },
+          {
+            "generated": 400,
+            "seq_len": 479,
+            "active": 245,
+            "frozen": 234,
+            "compression": 0.48851776123046875
+          },
+          {
+            "generated": 500,
+            "seq_len": 579,
+            "active": 297,
+            "frozen": 282,
+            "compression": 0.48704665899276733
+          },
+          {
+            "generated": 600,
+            "seq_len": 679,
+            "active": 346,
+            "frozen": 333,
+            "compression": 0.49042707681655884
+          },
+          {
+            "generated": 700,
+            "seq_len": 779,
+            "active": 398,
+            "frozen": 381,
+            "compression": 0.48908859491348267
+          },
+          {
+            "generated": 800,
+            "seq_len": 879,
+            "active": 424,
+            "frozen": 455,
+            "compression": 0.5176336765289307
+          },
+          {
+            "generated": 900,
+            "seq_len": 979,
+            "active": 448,
+            "frozen": 531,
+            "compression": 0.5423902273178101
+          },
+          {
+            "generated": 1000,
+            "seq_len": 1079,
+            "active": 546,
+            "frozen": 533,
+            "compression": 0.4939758777618408
+          },
+          {
+            "generated": 1100,
+            "seq_len": 1179,
+            "active": 585,
+            "frozen": 594,
+            "compression": 0.5038167834281921
+          },
+          {
+            "generated": 1200,
+            "seq_len": 1279,
+            "active": 619,
+            "frozen": 660,
+            "compression": 0.5160281658172607
+          },
+          {
+            "generated": 1300,
+            "seq_len": 1379,
+            "active": 672,
+            "frozen": 707,
+            "compression": 0.5126903653144836
+          },
+          {
+            "generated": 1400,
+            "seq_len": 1479,
+            "active": 702,
+            "frozen": 777,
+            "compression": 0.5253549814224243
+          },
+          {
+            "generated": 1500,
+            "seq_len": 1579,
+            "active": 786,
+            "frozen": 793,
+            "compression": 0.5022165775299072
+          },
+          {
+            "generated": 1600,
+            "seq_len": 1679,
+            "active": 791,
+            "frozen": 888,
+            "compression": 0.5288861989974976
+          },
+          {
+            "generated": 1700,
+            "seq_len": 1779,
+            "active": 875,
+            "frozen": 904,
+            "compression": 0.5081506371498108
+          },
+          {
+            "generated": 1800,
+            "seq_len": 1879,
+            "active": 887,
+            "frozen": 992,
+            "compression": 0.5279403924942017
+          },
+          {
+            "generated": 1900,
+            "seq_len": 1979,
+            "active": 928,
+            "frozen": 1051,
+            "compression": 0.5310763120651245
+          },
+          {
+            "generated": 2000,
+            "seq_len": 2079,
+            "active": 998,
+            "frozen": 1081,
+            "compression": 0.5199614763259888
+          },
+          {
+            "generated": 2048,
+            "seq_len": 2127,
+            "active": 1020,
+            "frozen": 1107,
+            "compression": 0.5204513072967529
+          }
+        ]
+      },
+      {
+        "target_len": 4096,
+        "actual_generated": 4096,
+        "seq_len": 4175,
+        "active": 2027,
+        "frozen": 2148,
+        "compression": 0.5144910216331482,
+        "tok_per_sec": 28.851471077766178,
+        "timeline": [
+          {
+            "generated": 100,
+            "seq_len": 179,
+            "active": 101,
+            "frozen": 78,
+            "compression": 0.4357541799545288
+          },
+          {
+            "generated": 200,
+            "seq_len": 279,
+            "active": 138,
+            "frozen": 141,
+            "compression": 0.5053763389587402
+          },
+          {
+            "generated": 300,
+            "seq_len": 379,
+            "active": 198,
+            "frozen": 181,
+            "compression": 0.47757256031036377
+          },
+          {
+            "generated": 400,
+            "seq_len": 479,
+            "active": 232,
+            "frozen": 247,
+            "compression": 0.5156576633453369
+          },
+          {
+            "generated": 500,
+            "seq_len": 579,
+            "active": 285,
+            "frozen": 294,
+            "compression": 0.5077720284461975
+          },
+          {
+            "generated": 600,
+            "seq_len": 679,
+            "active": 342,
+            "frozen": 337,
+            "compression": 0.49631810188293457
+          },
+          {
+            "generated": 700,
+            "seq_len": 779,
+            "active": 392,
+            "frozen": 387,
+            "compression": 0.4967907667160034
+          },
+          {
+            "generated": 800,
+            "seq_len": 879,
+            "active": 413,
+            "frozen": 466,
+            "compression": 0.530147910118103
+          },
+          {
+            "generated": 900,
+            "seq_len": 979,
+            "active": 472,
+            "frozen": 507,
+            "compression": 0.5178753733634949
+          },
+          {
+            "generated": 1000,
+            "seq_len": 1079,
+            "active": 541,
+            "frozen": 538,
+            "compression": 0.49860984086990356
+          },
+          {
+            "generated": 1100,
+            "seq_len": 1179,
+            "active": 585,
+            "frozen": 594,
+            "compression": 0.5038167834281921
+          },
+          {
+            "generated": 1200,
+            "seq_len": 1279,
+            "active": 635,
+            "frozen": 644,
+            "compression": 0.5035183429718018
+          },
+          {
+            "generated": 1300,
+            "seq_len": 1379,
+            "active": 688,
+            "frozen": 691,
+            "compression": 0.5010877847671509
+          },
+          {
+            "generated": 1400,
+            "seq_len": 1479,
+            "active": 740,
+            "frozen": 739,
+            "compression": 0.499661922454834
+          },
+          {
+            "generated": 1500,
+            "seq_len": 1579,
+            "active": 767,
+            "frozen": 812,
+            "compression": 0.5142495632171631
+          },
+          {
+            "generated": 1600,
+            "seq_len": 1679,
+            "active": 796,
+            "frozen": 883,
+            "compression": 0.5259082913398743
+          },
+          {
+            "generated": 1700,
+            "seq_len": 1779,
+            "active": 869,
+            "frozen": 910,
+            "compression": 0.5115233659744263
+          },
+          {
+            "generated": 1800,
+            "seq_len": 1879,
+            "active": 898,
+            "frozen": 981,
+            "compression": 0.5220862030982971
+          },
+          {
+            "generated": 1900,
+            "seq_len": 1979,
+            "active": 940,
+            "frozen": 1039,
+            "compression": 0.5250126123428345
+          },
+          {
+            "generated": 2000,
+            "seq_len": 2079,
+            "active": 965,
+            "frozen": 1114,
+            "compression": 0.535834550857544
+          },
+          {
+            "generated": 2100,
+            "seq_len": 2179,
+            "active": 1034,
+            "frozen": 1145,
+            "compression": 0.5254703760147095
+          },
+          {
+            "generated": 2200,
+            "seq_len": 2279,
+            "active": 1108,
+            "frozen": 1171,
+            "compression": 0.5138218402862549
+          },
+          {
+            "generated": 2300,
+            "seq_len": 2379,
+            "active": 1151,
+            "frozen": 1228,
+            "compression": 0.5161832571029663
+          },
+          {
+            "generated": 2400,
+            "seq_len": 2479,
+            "active": 1153,
+            "frozen": 1326,
+            "compression": 0.5348930954933167
+          },
+          {
+            "generated": 2500,
+            "seq_len": 2579,
+            "active": 1204,
+            "frozen": 1375,
+            "compression": 0.5331523418426514
+          },
+          {
+            "generated": 2600,
+            "seq_len": 2679,
+            "active": 1305,
+            "frozen": 1374,
+            "compression": 0.5128779411315918
+          },
+          {
+            "generated": 2700,
+            "seq_len": 2779,
+            "active": 1322,
+            "frozen": 1457,
+            "compression": 0.5242893099784851
+          },
+          {
+            "generated": 2800,
+            "seq_len": 2879,
+            "active": 1365,
+            "frozen": 1514,
+            "compression": 0.5258769989013672
+          },
+          {
+            "generated": 2900,
+            "seq_len": 2979,
+            "active": 1414,
+            "frozen": 1565,
+            "compression": 0.5253440737724304
+          },
+          {
+            "generated": 3000,
+            "seq_len": 3079,
+            "active": 1457,
+            "frozen": 1622,
+            "compression": 0.52679443359375
+          },
+          {
+            "generated": 3100,
+            "seq_len": 3179,
+            "active": 1493,
+            "frozen": 1686,
+            "compression": 0.5303554534912109
+          },
+          {
+            "generated": 3200,
+            "seq_len": 3279,
+            "active": 1600,
+            "frozen": 1679,
+            "compression": 0.5120463371276855
+          },
+          {
+            "generated": 3300,
+            "seq_len": 3379,
+            "active": 1628,
+            "frozen": 1751,
+            "compression": 0.5182006359100342
+          },
+          {
+            "generated": 3400,
+            "seq_len": 3479,
+            "active": 1648,
+            "frozen": 1831,
+            "compression": 0.5263006687164307
+          },
+          {
+            "generated": 3500,
+            "seq_len": 3579,
+            "active": 1704,
+            "frozen": 1875,
+            "compression": 0.5238893628120422
+          },
+          {
+            "generated": 3600,
+            "seq_len": 3679,
+            "active": 1738,
+            "frozen": 1941,
+            "compression": 0.5275890231132507
+          },
+          {
+            "generated": 3700,
+            "seq_len": 3779,
+            "active": 1771,
+            "frozen": 2008,
+            "compression": 0.5313575267791748
+          },
+          {
+            "generated": 3800,
+            "seq_len": 3879,
+            "active": 1868,
+            "frozen": 2011,
+            "compression": 0.5184326171875
+          },
+          {
+            "generated": 3900,
+            "seq_len": 3979,
+            "active": 1919,
+            "frozen": 2060,
+            "compression": 0.5177180171012878
+          },
+          {
+            "generated": 4000,
+            "seq_len": 4079,
+            "active": 1910,
+            "frozen": 2169,
+            "compression": 0.5317479372024536
+          },
+          {
+            "generated": 4096,
+            "seq_len": 4175,
+            "active": 2027,
+            "frozen": 2148,
+            "compression": 0.5144910216331482
+          }
+        ]
+      }
+    ]
+  }
+}

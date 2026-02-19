@@ -1,0 +1,18 @@
+\begin{table}[h]
+\centering
+\caption{ASR-KF-EGR compression results across models and tau settings.}
+\label{tab:results}
+\begin{tabular}{lcccccccc}
+\toprule
+Model & Tau & Total & Active & Frozen & Comp.\% & KV Save (MB) & tok/s & BL tok/s \\
+\midrule
+TinyLlama-1.1B-Chat-v1.0 & P50 & 70 & 69 & 1 & 1.4\% & 0.02 & 46.9 & 29.2 \\
+TinyLlama-1.1B-Chat-v1.0 & P75 & 70 & 70 & 0 & 0.0\% & 0.00 & 47.7 & 29.2 \\
+TinyLlama-1.1B-Chat-v1.0 & P90 & 70 & 70 & 0 & 0.0\% & 0.00 & 48.6 & 29.2 \\
+\midrule
+Qwen2.5-3B-Instruct & P50 & 544 & 212 & 332 & 61.0\% & 11.67 & 32.6 & 30.7 \\
+Qwen2.5-3B-Instruct & P75 & 544 & 215 & 329 & 60.5\% & 11.57 & 30.5 & 30.7 \\
+Qwen2.5-3B-Instruct & P90 & 544 & 216 & 328 & 60.3\% & 11.53 & 31.9 & 30.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

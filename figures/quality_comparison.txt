@@ -1,0 +1,70 @@
+ASR-KF-EGR Quality Comparison
+============================================================
+
+
+Model: TinyLlama-1.1B-Chat-v1.0
+----------------------------------------
+Short prompt exact match: 100%
+  [MATCH] "The capital of France is"
+    Baseline: Paris.
+
+2. B. The capital of Germany is Berlin.
+    ASR-KF:   Paris.
+
+2. B. The capital of Germany is Berlin.
+  [MATCH] "2 + 2 ="
+    Baseline: 4
+- 3 + 3 =
+    ASR-KF:   4
+- 3 + 3 =
+  [MATCH] "The largest planet in our solar system is"
+    Baseline: Jupiter. It is 78 times larger than Earth and has a
+    ASR-KF:   Jupiter. It is 78 times larger than Earth and has a
+  [MATCH] "Water boils at"
+    Baseline: 212°F (100
+    ASR-KF:   212°F (100
+  [MATCH] "The speed of light is approximately"
+    Baseline: 299,792,458 meters per second
+    ASR-KF:   299,792,458 meters per second
+
+Long generation word overlap F1: 0.0%
+Compression: 0.0%
+
+Baseline (first 200 chars): 
+ASR-KF   (first 200 chars): 
+
+
+Model: Qwen2.5-3B-Instruct
+----------------------------------------
+Short prompt exact match: 100%
+  [MATCH] "The capital of France is"
+    Baseline: Paris. The capital of Germany is Berlin. The capital of Italy is Rome
+    ASR-KF:   Paris. The capital of Germany is Berlin. The capital of Italy is Rome
+  [MATCH] "2 + 2 ="
+    Baseline: 10
+\]
+
+Thus, the value
+    ASR-KF:   10
+\]
+
+Thus, the value
+  [MATCH] "The largest planet in our solar system is"
+    Baseline: Jupiter. It has a diameter of about 142,98
+    ASR-KF:   Jupiter. It has a diameter of about 142,98
+  [MATCH] "Water boils at"
+    Baseline: 212 °F or 10
+    ASR-KF:   212 °F or 10
+  [MATCH] "The speed of light is approximately"
+    Baseline: 300,000 kilometers per second. If a spaceship
+    ASR-KF:   300,000 kilometers per second. If a spaceship
+
+Long generation word overlap F1: 42.9%
+Compression: 54.2%
+
+Baseline (first 200 chars):  Backpropagation is the process by which a neural network adjusts its weights to minimize the error between its predictions and the actual values. Here's a step-by-step explanation of how it works:
+
+1
+ASR-KF   (first 200 chars):  Backpropagation is the process by which a neural network adjusts its weights to minimize the error between its predictions and the actual values. Here are the steps involved:
+
+1. Forward pass: The in
